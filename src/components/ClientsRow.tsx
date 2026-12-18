@@ -13,6 +13,7 @@ const clients = [
   { file: 'c10', name: 'Mens Best Basics' },
   { file: 'c11', name: 'Market Street Prod' },
   { file: 'c12', name: 'Kuya Jerry' },
+  { file: 'c13', name: 'Whiteglove' },
 ]
 
 export default function ClientsRow() {
